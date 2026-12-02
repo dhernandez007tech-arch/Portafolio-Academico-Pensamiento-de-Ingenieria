@@ -1,6 +1,7 @@
 ---
 title: Tarea 10. Mi primer documento en LaTeX
-nav_order: 5
+parent: Pensamiento Ingeniería
+nav_order: 3
 ---
 
 # Tarea 10. Mi primer documento en LaTeX
