@@ -23,10 +23,9 @@ Esta acreditación fortalece mi formación en redes, un área base para mi desar
 
 ## Evidencia de acreditación
 
-[Consultar certificado]({{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }})
-
 [Verificar certificado en Coursera](https://coursera.org/verify/IRBBC4EXEMLR)
 
+[Ver certificado — Akamai Networking Fundamentals]({{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }})
 ---
 
 *Portafolio académico · Ingeniería en Inteligencia Artificial*
