@@ -31,8 +31,6 @@ Esta acreditación fortalece mi formación en redes, un área base para mi desar
   height="600"
   style="border: 1px solid #ccc; border-radius: 8px;">
 </iframe>
-
-[Ver certificado — Akamai Networking Fundamentals]({{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }})
 ---
 
 *Portafolio académico · Ingeniería en Inteligencia Artificial*
