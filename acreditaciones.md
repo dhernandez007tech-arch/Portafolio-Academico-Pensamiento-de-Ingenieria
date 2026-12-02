@@ -39,7 +39,7 @@ Esta acreditación fortalece mi formación en redes, un área base para mi desar
 
 ### Evidencia de acreditación
 
-[Consultar certificado en formato PDF]( {{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }} )
+[Consultar certificado]({{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }})
 
 [Verificar certificado en Coursera](https://coursera.org/verify/IRBBC4EXEMLR)
 
