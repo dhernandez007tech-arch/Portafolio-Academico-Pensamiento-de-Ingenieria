@@ -1,7 +1,7 @@
 ---
-layout: default
 title: Tarea 8. Simulación de Monte Carlo
-nav_order: 3
+parent: Pensamiento Ingeniería
+nav_order: 2
 ---
 
 # Tarea 8. Simulación de Monte Carlo
