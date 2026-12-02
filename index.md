@@ -20,7 +20,7 @@ nav_order: 1
   </div>
 
   <div class="portada-logo">
-    <img src="{{ '/assets/img/logo-ia.png' | relative_url }}"
+    <img src="{{ '/assets/img/Screenshot 2026-11-07 210351.png' | relative_url }}"
          alt="Logo de Ingeniería en Inteligencia Artificial">
   </div>
 </div>
