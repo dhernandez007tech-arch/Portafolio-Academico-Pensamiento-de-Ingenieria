@@ -366,3 +366,8 @@ svg {
   border-bottom: 1px solid rgba(255, 255, 255, 0.5);
   border-radius: 0;
 }
+/* Títulos en mayúsculas: Pensamiento Ingeniería y Acreditaciones */
+.nav-list-link[href*="pensamiento-ingenieria"],
+.nav-list-link[href*="acreditaciones"] {
+  text-transform: uppercase;
+}
