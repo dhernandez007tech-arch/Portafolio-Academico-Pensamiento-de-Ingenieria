@@ -25,6 +25,13 @@ Esta acreditación fortalece mi formación en redes, un área base para mi desar
 
 [Verificar certificado en Coursera](https://coursera.org/verify/IRBBC4EXEMLR)
 
+<iframe
+  src="{{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }}"
+  width="100%"
+  height="600"
+  style="border: 1px solid #ccc; border-radius: 8px;">
+</iframe>
+
 [Ver certificado — Akamai Networking Fundamentals]({{ '/assets/certificados/Akamai_Networking_Fundamentals.pdf' | relative_url }})
 ---
 
