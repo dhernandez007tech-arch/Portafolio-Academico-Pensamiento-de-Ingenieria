@@ -1,3 +1,9 @@
+---
+layout: default
+title: Inicio
+nav_order: 1
+---
+
 <div class="portada">
   <div class="portada-texto">
     <p class="portada-kicker">Universidad Iberoamericana · Ciudad de México</p>
@@ -18,3 +24,28 @@
          alt="Logo de Ingeniería en Inteligencia Artificial">
   </div>
 </div>
+
+## Sobre mí
+
+<div class="perfil">
+  <div class="perfil-foto">
+    <img src="{{ '/assets/img/foto-perfil.jpg' | relative_url }}"
+         alt="Fotografía de Dan Josué Hernández Pérez">
+  </div>
+
+  <div class="perfil-texto">
+    Soy Dan Josué Hernández Pérez, estudiante de Ingeniería en
+    Inteligencia Artificial en la Universidad Iberoamericana,
+    Ciudad de México.
+  </div>
+</div>
+
+## Información de contacto
+
+- **Correo electrónico:** [Agregar correo electrónico](mailto:correo@ejemplo.com)
+- **Institución:** Universidad Iberoamericana, Ciudad de México.
+- **Carrera:** Ingeniería en Inteligencia Artificial.
+
+---
+
+*Portafolio académico · Universidad Iberoamericana*
