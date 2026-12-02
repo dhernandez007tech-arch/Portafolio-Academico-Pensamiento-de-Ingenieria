@@ -1,7 +1,7 @@
 ---
-layout: default
 title: Tarea 7. Definición de problemas
-nav_order: 2
+parent: Pensamiento Ingeniería
+nav_order: 1
 ---
 
 # Tarea 7. Definición de problemas
