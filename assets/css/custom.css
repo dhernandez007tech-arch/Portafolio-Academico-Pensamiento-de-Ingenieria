@@ -307,11 +307,6 @@ svg {
     max-width: none !important;
   }
 }
-
-/* Mantener siempre visibles las páginas de abajo */
-.nav-list-item:has(> .nav-list-link[href*="matematicas-discretas"]) > .nav-list {
-  display: block;
-}
 /* Perfil académico */
 .perfil {
   display: flex;
