@@ -21,6 +21,25 @@ En esta sección se presenta el trabajo realizado mediante el planteamiento de p
 - Python
 - Google Colab
 
-## Evidencia del proyecto
+### 1. Repositorio de GitHub de Lógica Matemática
 
-[Consultar actividad en Google Colab](https://colab.research.google.com/drive/1rjlE1yzmE5uAGfh8FjUP6uy3k6uf1q-W)
+Consulta el código fuente y el cuaderno de la actividad, que se encuentran en un repositorio aparte.
+
+* [Consultar el repositorio de Lógica Matemática](https://github.com/dhernandez007tech-arch/logica-matematica)
+* [Ver directamente el código fuente (`apuntes_de_logica_con_python_completo.py`)](https://github.com/dhernandez007tech-arch/logica-matematica/blob/main/apuntes_de_logica_con_python_completo.py)
+* [Ver el cuaderno (`Apuntes_de_Logica_con_python_COMPLETO.ipynb`)](https://github.com/dhernandez007tech-arch/logica-matematica/blob/main/Apuntes_de_Logica_con_python_COMPLETO.ipynb)
+
+### 2. Código en Google Colab
+
+Abre el cuaderno en Google Colab para experimentar, editar y ejecutar el código en Python. (Puedes cambiar los valores de las variables, por ejemplo `hambre`, `tengo_tamal` o las listas de personas, para ver cómo cambian los resultados).
+
+* [Abrir código en Google Colab](https://colab.research.google.com/drive/1rjlE1yzmE5uAGfh8FjUP6uy3k6uf1q-W)
+
+### 3. Visualización directa de la actividad
+
+<iframe
+  src="{{ '/assets/logica-matematica.html' | relative_url }}"
+  width="100%"
+  height="700"
+  style="border: 1px solid #ccc; border-radius: 8px;">
+</iframe>
