@@ -4,47 +4,45 @@ title: Inicio
 nav_order: 1
 ---
 
-
 <div class="portada">
   <div class="portada-texto">
     <p class="portada-kicker">Universidad Iberoamericana · Ciudad de México</p>
-    <h1 class="portada-titulo">PORTAFOLIO ACADÉMICO</h1>
-    <div class="portada-linea"></div>
-    <h2 class="portada-materia">PENSAMIENTO DE INGENIERÍA</h2>
-    <p class="portada-carrera">Licenciatura en Ingeniería en Inteligencia Artificial</p>
-  </div>
 
-  <div class="portada-logo">
-    <img
-      src="{{ '/assets/img/Screenshot%202026-11-07%20210351.png' | relative_url }}"
-      alt="Logo de Ingeniería en Inteligencia Artificial, IBERO Ciudad de México">
+    <h1 class="portada-titulo">PORTAFOLIO ACADÉMICO</h1>
+
+    <div class="portada-linea"></div>
+
+    <h2 class="portada-materia">DAN JOSUÉ HERNÁNDEZ PÉREZ</h2>
+
+    <p class="portada-carrera">
+      Ingeniería en Inteligencia Artificial
+    </p>
   </div>
 </div>
 
-### *Creador: Dan Josué Hernández Pérez*  
-### **Mi primera página de Github.**
-Este portafolio está dedicado a la materia de Pensamiento de Ingeniería. Aquí recopilo las tareas, actividades y proyectos que vamos desarrollando a lo largo del curso.
+## Sobre mí
 
-## **Contenido**
+<div class="perfil">
+  <div class="perfil-foto">
+    <img src="{{ '/assets/img/foto-perfil.jpg' | relative_url }}"
+         alt="Fotografía de Dan Josué Hernández Pérez">
+  </div>
 
-### 1. Tarea 7. Definición de problemas
+  <div class="perfil-texto">
+    Soy Dan Josué Hernández Pérez, estudiante de Ingeniería en
+    Inteligencia Artificial en la Universidad Iberoamericana,
+    Ciudad de México.
 
-"Esta investigación fue desarrollada en equipo con Alin Rodríguez; en este apartado analizamos a fondo la problemática actual detrás de las recientes manifestaciones del IMSS, examinando sus causas y desmenuzando el conflicto."
+    <!-- Aquí agregaremos tu biografía personal y académica. -->
+  </div>
+</div>
 
-[Consultar la Tarea 7](tarea-7)
+## Información de contacto
 
-### 2. Tarea 8. Simulación de Monte Carlo
-
-"En esta tarea utilizamos el método de Monte Carlo mediante un cuaderno de Google Colab con Python, con el fin de proyectar cómo evoluciona el ahorro enfocado en el retiro a largo plazo."
-
-[Consultar la Tarea 8](tarea-8)
-
-### 3. Tarea 10. Mi primer documento en LaTeX
-
-"En esta tarea convertimos a LaTeX el documento de la Tarea 7, donde definimos y analizamos un problema sistémico: la problemática laboral y estructural del IMSS en México. Incluye el código fuente (.tex), la bibliografía en BibTeX (.bib) y el PDF.
-
-[Consultar la Tarea 10](tarea-10)
+- **Correo electrónico:** [Agregar correo electrónico](mailto:correo@ejemplo.com)
+- **Institución:** Universidad Iberoamericana, Ciudad de México.
+- **Carrera:** Ingeniería en Inteligencia Artificial.
 
 ---
 
-*Universidad Iberoamericana - Ingeniería en Inteligencia Artificial*
+*Portafolio académico · Universidad Iberoamericana*
