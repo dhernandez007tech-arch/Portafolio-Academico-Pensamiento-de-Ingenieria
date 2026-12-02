@@ -1,1 +1,15 @@
 <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+
+<script>
+  function subirMenu() {
+    var barra = document.querySelector('.side-bar');
+    if (barra) { barra.scrollTop = 0; }
+    var nav = document.querySelector('.site-nav');
+    if (nav) { nav.scrollTop = 0; }
+  }
+
+  window.addEventListener('load', function () {
+    subirMenu();
+    setTimeout(subirMenu, 150);
+  });
+</script>
