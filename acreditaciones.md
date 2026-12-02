@@ -23,6 +23,6 @@ En este apartado presento las acreditaciones que he obtenido como parte de mi fo
 
 ## Contenido
 
-### 1. [Networking Fundamentals — Akamai]({{ '/networking-fundamentals/' | relative_url }})
+### 1. [Networking Fundamentals — Akamai]({{ '/networking-fundamentals.html' | relative_url }})
 
 Curso autorizado por Akamai Technologies, Inc. y ofrecido a través de Coursera, enfocado en los fundamentos de las redes, la comunicación entre dispositivos y el papel de los protocolos.
