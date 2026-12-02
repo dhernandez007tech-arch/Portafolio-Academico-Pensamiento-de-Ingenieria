@@ -359,3 +359,10 @@ svg {
   z-index: 10;
   cursor: pointer;
 }
+/* ===== Encabezado: ACREDITACIONES ===== */
+.nav-list-link[href*="acreditaciones"] {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 0;
+}
