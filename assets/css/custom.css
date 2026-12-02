@@ -359,3 +359,8 @@ svg {
   border-bottom: 1px solid rgba(255, 255, 255, 0.5);
   border-radius: 0;
 }
+/* Flechas de los menús desplegables */
+.nav-list-expander {
+  z-index: 10;
+  cursor: pointer;
+}
