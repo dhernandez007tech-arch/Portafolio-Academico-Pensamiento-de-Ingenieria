@@ -319,3 +319,35 @@ svg {
 .nav-list-item:has(> .nav-list-link[href*="matematicas-discretas"]) > .nav-list {
   display: block;
 }
+/* Perfil académico */
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.perfil-foto {
+  flex: 0 1 220px;
+}
+
+.perfil-foto img {
+  width: 220px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.perfil-texto {
+  flex: 1 1 300px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .perfil {
+    justify-content: center;
+    text-align: center;
+  }
+}
