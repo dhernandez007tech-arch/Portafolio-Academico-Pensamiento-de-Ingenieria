@@ -2,6 +2,7 @@
 title: Grafos del Metro CDMX
 parent: MATEMÁTICAS DISCRETAS
 nav_order: 1
+permalink: /grafos-metro-cdmx/
 ---
 
 # 1. Grafos del Metro de la Ciudad de México
