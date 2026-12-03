@@ -1,6 +1,6 @@
 ---
 title: Teoría de Conjuntos
-parent: Matemáticas Discretas
+parent: MATEMÁTICAS DISCRETAS
 nav_order: 3
 ---
 
