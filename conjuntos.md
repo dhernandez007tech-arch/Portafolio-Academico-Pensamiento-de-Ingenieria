@@ -2,6 +2,7 @@
 title: Teoría de Conjuntos
 parent: MATEMÁTICAS DISCRETAS
 nav_order: 3
+permalink: /conjuntos/
 ---
 
 # Teoría de Conjuntos
