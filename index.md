@@ -37,7 +37,7 @@ nav_order: 1
     Soy Dan Josué Hernández Pérez, estudiante de Ingeniería en
     Inteligencia Artificial en la Universidad Iberoamericana,
     Ciudad de México. Aquí comparto mis proyectos, acreditaciones y trabajos
-    de mi trayectoria académica y profesional.
+    realizados durante mi trayectoria académica y profesional.
   </div>
 </div>
 
