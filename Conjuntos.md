@@ -26,6 +26,33 @@ Comprender los conceptos fundamentales de la teoría de conjuntos, identificar s
 - **Diferencia:** determina los elementos que pertenecen a un conjunto, pero no al otro.
 - **Complemento:** identifica los elementos que no pertenecen a un conjunto respecto al universal.
 
-## Recursos y actividades
+## Recursos de la actividad
 
-En este apartado se integrarán los ejercicios, códigos y materiales desarrollados durante el estudio de la teoría de conjuntos.
+En este apartado se encuentran los archivos y herramientas utilizados durante el desarrollo de la actividad. Estos recursos permiten consultar el código, revisar el cuaderno original y ejecutar o modificar los ejercicios.
+
+### Google Colab
+
+Plataforma interactiva que permite abrir, modificar y ejecutar el cuaderno de Python directamente.
+
+**[Abrir y modificar cuaderno en Google Colab](https://colab.research.google.com/github/dhernandez007tech-arch/Portafolio-Academico-Pensamiento-de-Ingenieria/blob/main/assets/notebooks/Apuntes_de_Conjuntos_Python%20(1).ipynb)**
+
+### Código fuente en Python (.py)
+
+Archivo que contiene el código desarrollado durante la actividad y permite consultar su implementación.
+
+**[Consultar código fuente en Python](https://github.com/dhernandez007tech-arch/Portafolio-Academico-Pensamiento-de-Ingenieria/blob/main/assets/notebooks/apuntes_de_conjuntos_python.py)**
+
+### Cuaderno de Jupyter (.ipynb)
+
+Archivo original que contiene los ejercicios, explicaciones y código desarrollado en la actividad.
+
+**[Consultar cuaderno de Jupyter](https://github.com/dhernandez007tech-arch/Portafolio-Academico-Pensamiento-de-Ingenieria/blob/main/assets/notebooks/Apuntes_de_Conjuntos_Python%20(1).ipynb)**
+
+## Visualización del cuaderno
+
+<iframe
+  src="{{ '/assets/notebooks/matematicas-discretas%20(1).html' | relative_url }}"
+  width="100%"
+  height="700"
+  style="border: 1px solid #ccc; border-radius: 8px;">
+</iframe>
