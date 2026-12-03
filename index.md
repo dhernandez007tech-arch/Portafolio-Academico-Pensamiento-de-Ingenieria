@@ -29,8 +29,8 @@ nav_order: 1
 
 <div class="perfil">
   <div class="perfil-foto">
-    <img src="{{ '/assets/img/foto-perfil.jpg' | relative_url }}"
-         alt="Fotografía de Dan Josué Hernández Pérez">
+<img src="{{ '/assets/img/FOTO%20PROFESIONAL.PNG' | relative_url }}"
+     alt="Fotografía de Dan Josué Hernández Pérez">
   </div>
 
   <div class="perfil-texto">
@@ -42,7 +42,7 @@ nav_order: 1
 
 ## Información de contacto
 
-- **Correo electrónico:** [Agregar correo electrónico](mailto:correo@ejemplo.com)
+- **Correo electrónico:** [Agregar correo electrónico](dhernandez007.tech@gmail.com)
 - **Institución:** Universidad Iberoamericana, Ciudad de México.
 - **Carrera:** Ingeniería en Inteligencia Artificial.
 
