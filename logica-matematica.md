@@ -38,7 +38,7 @@ Abre el cuaderno en Google Colab para experimentar, editar y ejecutar el código
 ### 3. Visualización directa de la actividad
 
 <iframe
-  src="{{ '/assets/logica-matematica.html' | relative_url }}"
+  src="{{ '/assets/matematicas-discretas.html' | relative_url }}"
   width="100%"
   height="700"
   style="border: 1px solid #ccc; border-radius: 8px;">
