@@ -18,3 +18,6 @@ En este proyecto aplicamos los conceptos de teoría de grafos para representar l
 
 En esta actividad se aplica la lógica matemática con Python: operadores lógicos, estructuras `if-else`, tablas de verdad con ciclos `for`, equivalencias lógicas, *modus ponens* y *modus tollens*, y lógica de predicados con los cuantificadores ∀ y ∃. Incluye el código fuente y el cuaderno desarrollado en Google Colab.
 
+### 3. [Teoría de Conjuntos]({{ '/conjuntos/' | relative_url }})
+En esta actividad se estudian los conceptos fundamentales de la teoría de conjuntos, como elementos, subconjuntos, conjunto universal y conjunto vacío. Además, se implementan operaciones entre conjuntos, incluyendo unión, intersección, diferencia y complemento, utilizando Python.
+
