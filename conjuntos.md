@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Teoría de Conjuntos
 parent: MATEMÁTICAS DISCRETAS
 nav_order: 3
